@@ -243,4 +243,3 @@ If you use this work, please cite the thesis:
 3. nodoubttome. *Skin Cancer 9 Classes (ISIC).* Kaggle, 2020. Derived from the ISIC archive / HAM10000 (P. Tschandl, C. Rosendahl, H. Kittler, *Scientific Data*, 5, 2018).
 4. F. Isensee, P. F. Jaeger, S. A. A. Kohl, J. Petersen, K. H. Maier-Hein. *nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation.* Nature Methods, 18(2):203–211, 2021. [doi:10.1038/s41592-020-01008-z](https://doi.org/10.1038/s41592-020-01008-z)
 5. L. McInnes, J. Healy, J. Melville. *UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction.* JOSS, 3(29):861, 2018. [doi:10.21105/joss.00861](https://doi.org/10.21105/joss.00861)
-6. 
